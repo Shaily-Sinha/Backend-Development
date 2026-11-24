@@ -1,8 +1,16 @@
 # Backend Development
 
-This repository contains my coursework, lab experiments, assignments, projects, and practice work for Backend Development.
+This repository contains my coursework, lab experiments, assignments, projects, and practice work for **Backend Development**.
 
-The repository is focused on understanding backend development concepts through practical implementation using technologies such as Node.js, Express.js, Python, MongoDB, PostgreSQL, EJS, Docker, GitHub Actions, and other backend tools.
+The repository focuses on understanding backend development concepts through practical implementation using technologies such as **Node.js, Express.js, Python, MongoDB, PostgreSQL, EJS, Docker, GitHub Actions**, and other backend development tools.
+
+---
+
+## Quick Links
+
+- [GitHub Pages](https://shaily-sinha.github.io/Backend-Development/)
+- [PBL Project — Eisenhower Todo Application](https://github.com/Shaily-Sinha/Eisenhower-Todo-PBL)
+- [Docker Hub Image — Eisenhower Todo PBL](https://hub.docker.com/r/shaily01/eisenhower-todo-pbl)
 
 ---
 
@@ -120,9 +128,9 @@ These implementations focus on applying backend concepts such as:
 
 ### Eisenhower Todo Application — Docker & CI/CD
 
-The PBL project extends an existing Eisenhower Todo application built using Node.js, Express.js, EJS, and MongoDB.
+The PBL project extends an existing **Eisenhower Todo Application** built using **Node.js, Express.js, EJS, and MongoDB**.
 
-The application was containerized and configured with an automated CI/CD workflow that tests the application before building and pushing its Docker image.
+The application was containerized using Docker and configured with an automated **CI/CD workflow** that tests the application before building and pushing its Docker image.
 
 **PBL GitHub Repository:**  
 [Eisenhower-Todo-PBL](https://github.com/Shaily-Sinha/Eisenhower-Todo-PBL)
@@ -206,7 +214,7 @@ For Python-based projects, install the required dependencies according to the in
 
 ## Purpose
 
-The purpose of this repository is to document my learning and practical implementation of Backend Development concepts.
+The purpose of this repository is to document my learning and practical implementation of **Backend Development** concepts.
 
 It serves as a collection of my:
 
