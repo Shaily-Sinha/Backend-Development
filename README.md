@@ -1,238 +1,129 @@
 # Backend Development
 
-This repository contains my coursework, lab experiments, assignments, projects, and practice work for **Backend Development**.
+Coursework repository for Backend Development, containing assignments, laboratory experiments, theory-class implementations, and API-testing resources. The work progresses from responsive client-side pages to database-backed APIs, server-rendered applications, Dockerized services, and CI/CD automation.
 
-The repository focuses on understanding backend development concepts through practical implementation using technologies such as **Node.js, Express.js, Python, MongoDB, PostgreSQL, EJS, Docker, GitHub Actions**, and other backend development tools.
+## What this repository demonstrates
 
----
+- Building HTTP servers and REST-style APIs with Express.js, Flask, and FastAPI
+- Handling routes, middleware, request bodies, route/query parameters, validation, and errors
+- Rendering server-side views with EJS and Django templates
+- Working with MongoDB/Mongoose, PostgreSQL JSONB, and SQLite
+- Managing application state with cookies and sessions
+- Packaging a multi-service application with Docker Compose and automating checks with GitHub Actions
 
-## Quick Links
-
-- [GitHub Pages](https://shaily-sinha.github.io/Backend-Development/)
-- [PBL Project — Eisenhower Todo Application](https://github.com/Shaily-Sinha/Eisenhower-Todo-PBL)
-- [Docker Hub Image — Eisenhower Todo PBL](https://hub.docker.com/r/shaily01/eisenhower-todo-pbl)
-
----
-
-## Repository Structure
-
-### Assignments
-
-Contains assignments completed as part of the Backend Development course.
-
-- [Assignments](./Assignments/)
-  - [Assignment 1](./Assignments/Assignment1/README.md)
-  - [Assignment 2](./Assignments/Assignment2/README.md)
-
-### Lab
-
-Contains practical lab experiments and applications developed during Backend Development labs.
-
-- [Lab](./Lab/)
-  - [Exam](./Lab/Exam/)
-  - [Experiment 1](./Lab/Exp1/)
-  - [Experiment 2](./Lab/Exp2/)
-  - [Experiment 12A](./Lab/Exp12A/)
-  - [Experiment 12B](./Lab/Exp12B/)
-  - [Experiment 13A](./Lab/Exp13A/)
-
-### Theory
-
-Contains implementations and practice work related to concepts covered in theory classes.
-
-- [Theory](./Theory/)
-  - [Task 5](./Theory/Task5/)
-  - [Unit 1](./Theory/Unit1/)
-  - [Unit 2](./Theory/Unit2/)
-
-### Postman
-
-Contains Postman-related files used for API testing and working with HTTP requests.
-
-- [Postman](./postman/)
-
----
-
-## Technologies Used
-
-- Node.js
-- Express.js
-- Python
-- MongoDB
-- PostgreSQL
-- JSONB
-- EJS
-- HTML
-- CSS
-- Postman
-- Docker
-- Docker Compose
-- GitHub Actions
-- Docker Hub
-- Git & GitHub
-
----
-
-## Concepts Covered
-
-The repository includes work related to:
-
-- Backend Development Fundamentals
-- Client-Server Architecture
-- HTTP Requests and Responses
-- RESTful APIs
-- Routing
-- Middleware
-- Server-Side Programming
-- Server-Side Rendering
-- Form Handling
-- CRUD Operations
-- Database Connectivity
-- MongoDB
-- PostgreSQL
-- JSON and JSONB
-- Request Body, Route Parameters, and Query Parameters
-- Validation
-- Error Handling
-- Static File Handling
-- API Testing using Postman
-- Automated API Testing
-- Docker Containerization
-- Multi-Container Applications using Docker Compose
-- CI/CD using GitHub Actions
-- Docker Image Management using Docker Hub
-
----
-
-## Projects and Practical Work
-
-The repository contains different backend development exercises and applications created as part of coursework and lab practice.
-
-These implementations focus on applying backend concepts such as:
-
-- Creating and managing servers
-- Handling client requests
-- Designing routes
-- Processing form data
-- Working with databases
-- Performing CRUD operations
-- Rendering dynamic web pages
-- Building and testing APIs
-- Handling errors and validating user input
-- Containerizing backend applications
-- Automating testing, Docker builds, and image deployment
-
----
-
-## PBL Assignment
-
-### Eisenhower Todo Application — Docker & CI/CD
-
-The PBL project extends an existing **Eisenhower Todo Application** built using **Node.js, Express.js, EJS, and MongoDB**.
-
-The application was containerized using Docker and configured with an automated **CI/CD workflow** that tests the application before building and pushing its Docker image.
-
-**PBL GitHub Repository:**  
-[Eisenhower-Todo-PBL](https://github.com/Shaily-Sinha/Eisenhower-Todo-PBL)
-
-**Docker Hub Image:**  
-[shaily01/eisenhower-todo-pbl](https://hub.docker.com/r/shaily01/eisenhower-todo-pbl)
-
-### PBL Implementation
-
-- Containerized the Express.js application using a Dockerfile
-- Configured Express.js and MongoDB as separate services using Docker Compose
-- Added persistent MongoDB storage using a Docker volume
-- Created `automationTesting.py` for automated route testing
-- Tested task creation, retrieval, update, deletion, and validation
-- Configured GitHub Actions for CI/CD
-- Automated application testing on every push to the `main` branch
-- Configured the pipeline to stop if automated tests fail
-- Automated Docker image building after successful tests
-- Used GitHub Secrets for secure Docker Hub authentication
-- Automatically pushed the final image to Docker Hub
-
-### CI/CD Workflow
+## Repository layout
 
 ```text
-Code Change
-    ↓
-Git Push
-    ↓
-GitHub Actions
-    ↓
-Start Express + MongoDB
-    ↓
-Run automationTesting.py
-    ↓
-Automated Tests Pass
-    ↓
-Build Docker Image
-    ↓
-Push Image to Docker Hub
+Backend/
+├── Assignments/   # Course assignments
+├── Lab/           # Laboratory experiments and PBL work
+├── Theory/        # Lecture-wise implementations
+└── postman/       # Postman collections and API-testing files
 ```
 
----
+## Assignments
 
-## Getting Started
+- [Assignment 1 — Notes App](./Assignments/Assignment1/README.md): browser-based notes application with LocalStorage, search, filters, themes, drag-and-drop, and JSON import/export.
+- [Assignment 2 — PostgreSQL and JSONB](./Assignments/Assignment2/README.md): relational product catalogue with flexible JSONB attributes, JSONB operators, GIN indexing, and a MongoDB comparison.
 
-### Prerequisites
+## Featured implementations
 
-Depending on the project or experiment, you may need:
+| Project | Highlights |
+| --- | --- |
+| [Eisenhower Todo PBL](./Lab/Exam/eisenhower-todo/README.md) | CRUD todo application arranged by urgency/importance, backed by MongoDB and delivered through Docker Compose plus a GitHub Actions pipeline. |
+| [Express & EJS](./Lab/Exp12A/README.md) | Text, HTML, and JSON responses; POST handling; route/query parameters; a calculator endpoint; and dynamic EJS pages. |
+| [Sessions & Cookies](./Lab/Exp12B/README.md) | Visit tracking, cookie lifecycle operations, session-based login/logout, and a combined Express demo. |
+| [FastAPI Student APIs](./Theory/Unit1/Lecture5/README.md) | CRUD endpoints, Pydantic models, path/query parameters, validation, and automatic API documentation. |
+| [Django projects](./Lab/Exp15/) | Todo and student-system applications that demonstrate Django models, migrations, views, URLs, templates, and static assets. |
 
-- Node.js
-- npm
-- Python
-- MongoDB
-- PostgreSQL
-- Postman
-- Docker
+## Laboratory work
 
-### Clone the Repository
+| Experiment | Contents |
+| --- | --- |
+| [Experiment 1](./Lab/Exp1/) | HTML fundamentals and basic web-page structure. |
+| [Experiment 2](./Lab/Exp2/) | CSS using external, internal, and inline styles; selectors, layout, and animations. |
+| [Experiment 3](./Lab/Exp3/README.md) | Responsive HTML/CSS web page. |
+| [Experiment 4](./Lab/Exp4/README.md) | Responsive pages built with Bootstrap and Tailwind CSS. |
+| [Experiments 7 & 8](./Lab/Exp7%268/) | JavaScript and DOM-based web exercise. |
+| [Experiment 12A](./Lab/Exp12A/README.md) | Node.js, Express.js, JSON responses, routing, and EJS templating. |
+| [Experiment 12B](./Lab/Exp12B/README.md) | Cookies and session management with Express.js. |
+| [Experiment 13A](./Lab/Exp13A/README.md) | Express and Mongoose user-management application. |
+| [Experiment 15](./Lab/Exp15/) | Django todo application. |
+| [Experiment 15 (v2)](./Lab/Exp15%28v2%29/) | Enhanced Django todo application with static assets and shared templates. |
+| [UV/Django experiment](./Lab/ExpUV/college/README.md) | Django college project managed with `uv`. |
+| [Exam / PBL](./Lab/Exam/eisenhower-todo/README.md) | Eisenhower Todo application with Docker, MongoDB, automated testing, and GitHub Actions CI/CD. |
 
-Clone the repository to your local system:
+## Theory implementations
+
+### Unit 1
+
+- [Lecture 3](./Theory/Unit1/Lecture3/README.md) — Express with EJS and a Flask application.
+- [Lecture 5](./Theory/Unit1/Lecture5/README.md) — FastAPI student-management CRUD API.
+- [Lecture 6](./Theory/Unit1/Lecture6/README.md) — Express sessions and cookies.
+
+### Unit 2
+
+- [Lecture 15](./Theory/Unit2/Lecture15/) — e-commerce data modelling, SQLite, MongoDB/Mongoose, and validation exercises.
+- [Lecture 19](./Theory/Unit2/Lecture19/) — FastAPI and SQLAlchemy student API.
+
+### Unit 3
+
+- [Lecture 26](./Theory/Unit3/Lecture26/student_system/) — Django student-system project.
+
+## Technologies represented
+
+- HTML, CSS, JavaScript, Bootstrap, Tailwind CSS, and EJS
+- Node.js, Express.js, Mongoose, `cookie-parser`, and `express-session`
+- Python, Flask, FastAPI, Uvicorn, SQLAlchemy, Django, and `uv`
+- MongoDB, PostgreSQL/JSONB, and SQLite
+- Postman, Docker, Docker Compose, GitHub Actions, and Docker Hub
+
+## Topics covered
+
+| Area | Topics |
+| --- | --- |
+| Web foundations | HTML structure, CSS styling, responsive design, layouts, animations, Bootstrap, Tailwind CSS, and JavaScript DOM manipulation. |
+| Backend fundamentals | Client-server architecture, HTTP request-response flow, Node.js, npm, Python environments, routing, middleware, and static files. |
+| API development | REST-style design, GET/POST/PUT/DELETE methods, status codes, JSON responses, request bodies, route parameters, query parameters, validation, and error handling. |
+| Server-side rendering | EJS views, Django templates, dynamic data rendering, forms, and template control flow. |
+| Data management | CRUD operations, MongoDB, Mongoose models, PostgreSQL, JSONB operators and GIN indexes, SQLite, and SQLAlchemy. |
+| State and security concepts | Cookies, sessions, login/logout flows, cookie expiry, `HttpOnly` cookies, and session destruction. |
+| Testing and delivery | Postman API testing, automated route testing with Python, Docker, Docker Compose, GitHub Actions CI/CD, Docker Hub, and environment-based configuration. |
+
+## Running an individual project
+
+Each project is self-contained. Open the README in its directory first; it lists its dependencies and run instructions. Common patterns are:
 
 ```bash
-git clone https://github.com/Shaily-Sinha/Backend-Development.git
-```
-
-Navigate into the repository:
-
-```bash
-cd Backend-Development
-```
-
-For Node.js-based projects, install the required dependencies using:
-
-```bash
+# Node.js projects
 npm install
+npm start
+
+# Django projects
+python manage.py runserver
+
+# FastAPI projects (where applicable)
+uvicorn main:app --reload
 ```
 
-For Python-based projects, install the required dependencies according to the individual project requirements.
+Browser-only exercises can be opened directly through their `index.html` files. Database-backed projects may require a local MongoDB or PostgreSQL instance, as specified in their individual documentation.
 
----
+### PBL: Docker workflow
 
-## Purpose
+The Eisenhower Todo project can be run as a complete two-service setup:
 
-The purpose of this repository is to document my learning and practical implementation of **Backend Development** concepts.
+```bash
+cd Lab/Exam/eisenhower-todo
+docker compose up --build
+```
 
-It serves as a collection of my:
+This starts the Express application and MongoDB together. The included `automationTesting.py` checks task creation, retrieval, updates, deletion, validation, and invalid-ID handling. Its GitHub Actions workflow runs those checks before building and publishing the Docker image.
 
-- Lab work
-- Assignments
-- Theory implementations
-- Backend practice
-- API development exercises
-- Database-related work
-- Docker and containerization practice
-- CI/CD implementation
+## PBL quick links
 
-The repository will be updated as I continue learning and implementing new Backend Development concepts.
-
----
+- [PBL source repository](https://github.com/Shaily-Sinha/Eisenhower-Todo-PBL)
+- [Docker Hub image](https://hub.docker.com/r/shaily01/eisenhower-todo-pbl)
 
 ## Author
 
-**Shaily Sinha**
-
-GitHub: [Shaily-Sinha](https://github.com/Shaily-Sinha)
+Shaily Sinha — [GitHub](https://github.com/Shaily-Sinha)
