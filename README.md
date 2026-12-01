@@ -1,132 +1,220 @@
 # Backend Development
 
-Coursework repository for Backend Development, containing assignments, laboratory experiments, theory-class implementations, and API-testing resources. The work progresses from responsive client-side pages to asynchronous data exchange, database-backed APIs, server-rendered applications, Dockerized services, and CI/CD automation.
+This repository contains the assignments, laboratory experiments, theory
+implementations, API testing resources, Docker setup, and CI/CD work completed
+for the Backend Development course. The work moves from HTML, CSS, and JavaScript
+fundamentals to Express, Flask, FastAPI, Django, databases, Docker, and automated
+deployment.
 
-## What this repository demonstrates
+**GitHub Pages:** [https://shaily-sinha.github.io/Backend-Development/](https://shaily-sinha.github.io/Backend-Development/)  
+**GitHub Repository:** [https://github.com/Shaily-Sinha/Backend-Development](https://github.com/Shaily-Sinha/Backend-Development)
 
-- Building responsive and interactive web applications using HTML, CSS, and JavaScript
-- Working with JavaScript arrays, objects, functions, and data manipulation methods
-- Performing asynchronous data exchange using AJAX, Fetch API, JSON, XML, and jQuery
-- Building HTTP servers and REST-style APIs with Express.js, Flask, and FastAPI
-- Handling routes, middleware, request bodies, route/query parameters, validation, and errors
-- Rendering server-side views with EJS and Django templates
-- Working with MongoDB/Mongoose, PostgreSQL JSONB, and SQLite
-- Managing application state with cookies and sessions
-- Packaging a multi-service application with Docker Compose and automating checks with GitHub Actions
-
-## Repository Layout
+## Repository Overview
 
 ```text
 Backend/
 ├── Assignments/   # Course assignments
-├── Lab/           # Laboratory experiments and PBL work
-├── Theory/        # Lecture-wise implementations
-└── postman/       # Postman collections and API-testing files
+├── Lab/           # Laboratory experiments and PBL projects
+├── Theory/        # Lecture-wise theory implementations
+├── postman/       # Postman collections and API testing assets
+└── README.md      # Repository documentation and navigation
 ```
 
-## Assignments
+## Technologies Used
 
-- [Assignment 1 — Notes App](./Assignments/Assignment1/): Browser-based notes application with LocalStorage, search, filters, themes, drag-and-drop, and JSON import/export.
-- [Assignment 2 — PostgreSQL and JSONB](./Assignments/Assignment2/): Relational product catalogue with flexible JSONB attributes, JSONB operators, GIN indexing, and a MongoDB comparison.
+- HTML5, CSS3, JavaScript ES6, Bootstrap, and Tailwind CSS
+- DOM manipulation, AJAX, Fetch API, JSON, XML, DOMParser, and jQuery
+- Node.js, npm, Express.js, EJS, Mongoose, cookies, and sessions
+- Python, Flask, FastAPI, Pydantic, Uvicorn, SQLAlchemy, Django, and UV
+- MongoDB, PostgreSQL and JSONB, SQLite
+- Postman
+- Docker and Docker Compose
+- GitHub Actions and Docker Hub
 
-## Laboratory Work
+---
 
-| Experiment | Contents |
-| --- | --- |
-| [Experiment 1](./Lab/Exp1/) | HTML5 fundamentals, semantic elements, text formatting, lists, tables, forms, multimedia, and interactive elements. |
-| [Experiment 2](./Lab/Exp2/) | External, internal, and inline CSS; selectors, Flexbox, Grid, responsive design, transitions, and animations. |
-| [Experiment 3](./Lab/Exp3/) | Responsive HTML/CSS web page. |
-| [Experiment 4](./Lab/Exp4/) | Responsive pages built with Bootstrap and Tailwind CSS. |
-| [Experiment 5](./Lab/Exp5/) | JavaScript arrays, objects, functions, string and data manipulation methods, and a simple Library Management utility. |
-| [Experiments 7 & 8](./Lab/Exp7%268/) | JavaScript and DOM-based web exercise. |
-| [Experiments 9, 10 & 11](./Lab/Exp9_10_11/) | Asynchronous data exchange using AJAX, JSON, XML, Fetch API, DOMParser, jQuery, and dynamic DOM updates. |
-| [Experiment 12A](./Lab/Exp12A/) | Node.js, Express.js, JSON responses, routing, and EJS templating. |
-| [Experiment 12B](./Lab/Exp12B/) | Cookies and session management with Express.js. |
-| [Experiment 13A](./Lab/Exp13A/) | Express and Mongoose user-management application. |
-| [Experiment 15](./Lab/Exp15/) | Django todo application. |
-| [Experiment 15 (v2)](./Lab/Exp15%28v2%29/) | Enhanced Django todo application with static assets and shared templates. |
-| [UV/Django Experiment](./Lab/ExpUV/college/) | Django college project managed with `uv`. |
-| [Exam / PBL](./Lab/Exam/eisenhower-todo/) | Eisenhower Todo application with Docker, MongoDB, automated testing, and GitHub Actions CI/CD. |
+# Assignments
 
-## Theory Implementations
+The [Assignments README](./Assignments/README.md) provides an overview of all
+submitted assignments.
 
-### Unit 1
+| Assignment | README | Project Summary |
+|---|---|---|
+| Assignment 1 | [Notes App README](./Assignments/Assignment1/README.md) | Browser-based notes application with LocalStorage, search, themes, drag-and-drop, and JSON import/export |
+| Assignment 2 | [PostgreSQL and JSONB README](./Assignments/Assignment2/README.md) | PostgreSQL JSONB product catalogue with operators, GIN indexing, and MongoDB comparison |
 
-- [Lecture 3](./Theory/Unit1/Lecture3/) — Express with EJS and a Flask application.
-- [Lecture 5](./Theory/Unit1/Lecture5/) — FastAPI student-management CRUD API.
-- [Lecture 6](./Theory/Unit1/Lecture6/) — Express sessions and cookies.
+---
 
-### Unit 2
+# Laboratory Experiments
 
-- [Lecture 15](./Theory/Unit2/Lecture15/) — E-commerce data modelling, SQLite, MongoDB/Mongoose, and validation exercises.
-- [Lecture 19](./Theory/Unit2/Lecture19/) — FastAPI and SQLAlchemy student API.
+## HTML and CSS
 
-### Unit 3
+| Experiment | README | Project Summary |
+|---|---|---|
+| Experiment 1 | [Exp1 README](./Lab/Exp1/README.md) | HTML5 semantic structure, forms, tables, media, and page layout |
+| Experiment 2 | [Exp2 README](./Lab/Exp2/README.md) | External, internal, and inline CSS, selectors, Flexbox, Grid, transitions, and animations |
+| Experiment 3 | [Exp3 README](./Lab/Exp3/README.md) | Responsive HTML and CSS web page |
+| Experiment 4 | [Exp4 README](./Lab/Exp4/README.md) | Responsive pages using Bootstrap and Tailwind CSS |
 
-- [Lecture 26](./Theory/Unit3/Lecture26/) — Django student-system project.
+## JavaScript
 
-## Technologies Represented
+| Experiment | README | Project Summary |
+|---|---|---|
+| Experiment 5 | [Exp5 README](./Lab/Exp5/README.md) | Arrays, objects, functions, string methods, data manipulation, and Library Management utility |
+| Experiments 7 and 8 | [Exp7 and Exp8 README](./Lab/Exp7&8/README.md) | ES6 To-Do application using classes, arrow functions, array methods, event handling, and DOM updates |
+| Experiments 9, 10 and 11 | [Exp9, Exp10 and Exp11 README](./Lab/Exp9_10_11/README.md) | AJAX, JSON, XML, Fetch API, DOMParser, jQuery, asynchronous requests, and dynamic DOM updates |
 
-- HTML, CSS, JavaScript, Bootstrap, Tailwind CSS, and EJS
-- AJAX, Fetch API, JSON, XML, DOMParser, and jQuery
-- Node.js, Express.js, Mongoose, `cookie-parser`, and `express-session`
-- Python, Flask, FastAPI, Uvicorn, SQLAlchemy, Django, and `uv`
-- MongoDB, PostgreSQL/JSONB, and SQLite
-- Postman, Docker, Docker Compose, GitHub Actions, and Docker Hub
+## Node.js, Express, and Databases
 
-## Topics Covered
+| Experiment | README | Project Summary |
+|---|---|---|
+| Experiment 12A | [Exp12A README](./Lab/Exp12A/README.md) | Node.js and Express routing, JSON responses, and EJS server-side templates |
+| Experiment 12B | [Exp12B README](./Lab/Exp12B/README.md) | Express cookies and session management |
+| Experiment 13A | [Exp13A README](./Lab/Exp13A/README.md) | Express and Mongoose user-management application |
 
-| Area | Topics |
-| --- | --- |
-| Web foundations | HTML structure, CSS styling, responsive design, layouts, animations, Bootstrap, Tailwind CSS, JavaScript arrays, objects, functions, and DOM manipulation. |
-| Asynchronous web development | AJAX, Fetch API, asynchronous requests, JSON processing, XML parsing with DOMParser, jQuery AJAX, dynamic DOM updates, and error handling. |
-| Backend fundamentals | Client-server architecture, HTTP request-response flow, Node.js, npm, Python environments, routing, middleware, and static files. |
-| API development | REST-style design, GET/POST/PUT/DELETE methods, status codes, JSON responses, request bodies, route parameters, query parameters, validation, and error handling. |
-| Server-side rendering | EJS views, Django templates, dynamic data rendering, forms, and template control flow. |
-| Data management | CRUD operations, JavaScript collections, MongoDB, Mongoose models, PostgreSQL, JSONB operators and GIN indexes, SQLite, and SQLAlchemy. |
-| State and security concepts | Cookies, sessions, login/logout flows, cookie expiry, `HttpOnly` cookies, and session destruction. |
-| Testing and delivery | Browser DevTools, Postman API testing, automated route testing with Python, Docker, Docker Compose, GitHub Actions CI/CD, Docker Hub, and environment-based configuration. |
+## Django Projects
 
-## Running an Individual Project
+| Experiment | README | Project Summary |
+|---|---|---|
+| Experiment 15 | [Exp15 README](./Lab/Exp15/README.md) | Basic Django To-Do application with SQLite |
+| Experiment 15 (v2) | [Exp15 v2 README](./Lab/Exp15(v2)/README.md) | Improved Django To-Do app with POST-only actions, validation, static assets, and safe object lookup |
+| UV Django Experiment | [ExpUV overview](./Lab/ExpUV/README.md) | Django project setup managed with UV |
+| College Django Project | [ExpUV College README](./Lab/ExpUV/college/README.md) | Django `college` project and `students` application |
 
-Each project is self-contained. Open the documentation in its directory first; it lists its dependencies and run instructions.
+## PBL / Examination Work
 
-Common patterns are:
+| Project | README | Project Summary |
+|---|---|---|
+| Eisenhower To-Do PBL | [PBL README](./Lab/Exam/eisenhower-todo/README.md) | Dockerized Express and MongoDB task application with automated testing and GitHub Actions CI/CD |
 
-```bash
-# Node.js projects
+**PBL Repository:** [Shaily-Sinha/Eisenhower-Todo-PBL](https://github.com/Shaily-Sinha/Eisenhower-Todo-PBL)  
+**Docker Hub:** [eisenhower-todo-pbl](https://hub.docker.com/r/shaily01/eisenhower-todo-pbl)
+
+---
+
+# Theory Implementations
+
+## Unit 1
+
+The [Unit 1 README](./Theory/Unit1/README.md) links the lecture work in this unit.
+
+| Lecture | README | Project Summary |
+|---|---|---|
+| Lecture 3 | [Lecture 3 README](./Theory/Unit1/Lecture3/README.md) | Express.js with EJS and Flask routes/templates |
+| Lecture 5 | [Lecture 5 README](./Theory/Unit1/Lecture5/README.md) | FastAPI setup and student-management CRUD API |
+| Lecture 6 | [Lecture 6 README](./Theory/Unit1/Lecture6/README.md) | Express cookies and session management examples |
+
+## Unit 2
+
+The [Unit 2 README](./Theory/Unit2/README.md) links the lecture work in this unit.
+
+| Lecture | README | Project Summary |
+|---|---|---|
+| Lecture 15 | [Lecture 15 README](./Theory/Unit2/Lecture15/README.md) | E-commerce data modelling, SQLAlchemy/SQLite, Mongoose/MongoDB, and Pydantic validation |
+| Lecture 15 - Task 1 | [E-commerce model README](./Theory/Unit2/Lecture15/Task1/README.md) | Conceptual entity relationships and cardinality |
+| Lecture 19 | [Lecture 19 README](./Theory/Unit2/Lecture19/README.md) | FastAPI, SQLAlchemy, Pydantic, SQLite, filtering, pagination, CRUD, and enrollments |
+
+## Unit 3
+
+The [Unit 3 README](./Theory/Unit3/README.md) links the lecture work in this unit.
+
+| Lecture | README | Project Summary |
+|---|---|---|
+| Lecture 26 | [Lecture 26 README](./Theory/Unit3/Lecture26/README.md) | Django project structure, URL routing, views, JSON responses, SQLite, and admin setup |
+
+---
+
+# API and Postman Testing
+
+The repository includes Postman collections and API testing resources for its
+Express and FastAPI projects. Open the collection matching the project you are
+running and update the base URL if the server uses a different host or port.
+
+Typical API URLs:
+
+```text
+Express.js: http://localhost:3000
+FastAPI:    http://127.0.0.1:8000
+Django:     http://127.0.0.1:8000
+```
+
+---
+
+# How to Run the Projects
+
+Each project has its own README with exact dependencies and commands. Use the
+README linked in the tables above before starting it.
+
+## HTML and CSS projects
+
+Open the main `index.html` file directly, or run a local server:
+
+```powershell
+cd "D:\UPES_FILES\SEM 5\Backend\Lab\Exp1"
+python -m http.server 8000
+```
+
+For JavaScript projects that load JSON or XML files, use a local HTTP server
+instead of opening the page through `file://`.
+
+## Node.js and Express projects
+
+```powershell
+cd "D:\UPES_FILES\SEM 5\Backend\Lab\<Express-project>"
 npm install
 npm start
+```
 
-# Django projects
-python manage.py runserver
+Some experiments use `npm run dev` or `node app.js`. Check the linked project
+README for the exact command.
 
-# FastAPI projects
+## FastAPI projects
+
+```powershell
+cd "D:\UPES_FILES\SEM 5\Backend\<FastAPI-project>"
+pip install -r requirement.txt
 uvicorn main:app --reload
 ```
 
-Browser-only exercises can generally be opened through their `index.html` files.
+Open `http://127.0.0.1:8000/docs` for Swagger UI.
 
-Experiments that use AJAX, Fetch API, XML, or JSON file requests should be run through a local HTTP server such as **VS Code Live Server** rather than directly through the `file://` protocol.
+## Django projects
 
-Database-backed projects may require a local MongoDB or PostgreSQL instance, as specified in their individual documentation.
+```powershell
+cd "D:\UPES_FILES\SEM 5\Backend\Lab\Exp15"
+.\venv\Scripts\Activate.ps1
+python manage.py migrate
+python manage.py runserver
+```
 
-### PBL: Docker Workflow
+Open `http://127.0.0.1:8000/`. If the project uses UV, use `uv sync`,
+`uv run python manage.py migrate`, and `uv run python manage.py runserver`.
 
-The Eisenhower Todo project can be run as a complete two-service setup:
+## Docker PBL project
 
-```bash
-cd Lab/Exam/eisenhower-todo
+```powershell
+cd "D:\UPES_FILES\SEM 5\Backend\Lab\Exam\eisenhower-todo"
 docker compose up --build
 ```
 
-This starts the Express application and MongoDB together. The included `automationTesting.py` checks task creation, retrieval, updates, deletion, validation, and invalid-ID handling. Its GitHub Actions workflow runs those checks before building and publishing the Docker image.
+Stop all containers with `docker compose down`.
 
-## PBL Quick Links
+---
 
-- [PBL Source Repository](https://github.com/Shaily-Sinha/Eisenhower-Todo-PBL)
-- [Docker Hub Image](https://hub.docker.com/r/shaily01/eisenhower-todo-pbl)
+# Learning Topics
+
+| Area | Topics |
+|---|---|
+| Web foundations | HTML structure, semantic elements, CSS styling, responsive design, Bootstrap, Tailwind CSS, layouts, animations, and DOM manipulation |
+| JavaScript | ES6 syntax, arrays, objects, functions, string methods, callbacks, arrow functions, classes, spread syntax, event handling, and data processing |
+| Asynchronous web development | AJAX, Fetch API, JSON, XML, DOMParser, jQuery, promises, and dynamic page updates |
+| Backend fundamentals | HTTP requests and responses, Node.js, routing, middleware, static files, Flask, FastAPI, and Django |
+| API development | REST routes, GET/POST/PUT/DELETE, request bodies, query parameters, route parameters, status codes, validation, and error responses |
+| Server-side rendering | EJS, Django templates, dynamic pages, and form handling |
+| Data management | MongoDB, Mongoose, PostgreSQL JSONB, SQLite, SQLAlchemy, CRUD operations, and database relationships |
+| State management | Cookies, sessions, session expiry, HttpOnly cookies, login/logout state, and session destruction |
+| Testing and delivery | Browser DevTools, Postman, Python route tests, Docker, Docker Compose, GitHub Actions, and Docker Hub |
 
 ## Author
 
-Shaily Sinha — [GitHub](https://github.com/Shaily-Sinha)
+**Shaily Sinha** — [GitHub Profile](https://github.com/Shaily-Sinha)
