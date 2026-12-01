@@ -35,13 +35,13 @@ Backend/
 
 # Assignments
 
-The [Assignments README](./Assignments/README.md) provides an overview of all
+The [Assignments README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Assignments/README.md) provides an overview of all
 submitted assignments.
 
 | Assignment | README | Project Summary |
 |---|---|---|
-| Assignment 1 | [Notes App README](./Assignments/Assignment1/README.md) | Browser-based notes application with LocalStorage, search, themes, drag-and-drop, and JSON import/export |
-| Assignment 2 | [PostgreSQL and JSONB README](./Assignments/Assignment2/README.md) | PostgreSQL JSONB product catalogue with operators, GIN indexing, and MongoDB comparison |
+| Assignment 1 | [Notes App README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Assignments/Assignment1/README.md) | Browser-based notes application with LocalStorage, search, themes, drag-and-drop, and JSON import/export |
+| Assignment 2 | [PostgreSQL and JSONB README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Assignments/Assignment2/README.md) | PostgreSQL JSONB product catalogue with operators, GIN indexing, and MongoDB comparison |
 
 ---
 
@@ -51,41 +51,41 @@ submitted assignments.
 
 | Experiment | README | Project Summary |
 |---|---|---|
-| Experiment 1 | [Exp1 README](./Lab/Exp1/README.md) | HTML5 semantic structure, forms, tables, media, and page layout |
-| Experiment 2 | [Exp2 README](./Lab/Exp2/README.md) | External, internal, and inline CSS, selectors, Flexbox, Grid, transitions, and animations |
-| Experiment 3 | [Exp3 README](./Lab/Exp3/README.md) | Responsive HTML and CSS web page |
-| Experiment 4 | [Exp4 README](./Lab/Exp4/README.md) | Responsive pages using Bootstrap and Tailwind CSS |
+| Experiment 1 | [Exp1 README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Lab/Exp1/README.md) | HTML5 semantic structure, forms, tables, media, and page layout |
+| Experiment 2 | [Exp2 README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Lab/Exp2/README.md) | External, internal, and inline CSS, selectors, Flexbox, Grid, transitions, and animations |
+| Experiment 3 | [Exp3 README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Lab/Exp3/README.md) | Responsive HTML and CSS web page |
+| Experiment 4 | [Exp4 README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Lab/Exp4/README.md) | Responsive pages using Bootstrap and Tailwind CSS |
 
 ## JavaScript
 
 | Experiment | README | Project Summary |
 |---|---|---|
-| Experiment 5 | [Exp5 README](./Lab/Exp5/README.md) | Arrays, objects, functions, string methods, data manipulation, and Library Management utility |
-| Experiments 7 and 8 | [Exp7 and Exp8 README](./Lab/Exp7&8/README.md) | ES6 To-Do application using classes, arrow functions, array methods, event handling, and DOM updates |
-| Experiments 9, 10 and 11 | [Exp9, Exp10 and Exp11 README](./Lab/Exp9_10_11/README.md) | AJAX, JSON, XML, Fetch API, DOMParser, jQuery, asynchronous requests, and dynamic DOM updates |
+| Experiment 5 | [Exp5 README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Lab/Exp5/README.md) | Arrays, objects, functions, string methods, data manipulation, and Library Management utility |
+| Experiments 7 and 8 | [Exp7 and Exp8 README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Lab/Exp7%268/README.md) | ES6 To-Do application using classes, arrow functions, array methods, event handling, and DOM updates |
+| Experiments 9, 10 and 11 | [Exp9, Exp10 and Exp11 README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Lab/Exp9_10_11/README.md) | AJAX, JSON, XML, Fetch API, DOMParser, jQuery, asynchronous requests, and dynamic DOM updates |
 
 ## Node.js, Express, and Databases
 
 | Experiment | README | Project Summary |
 |---|---|---|
-| Experiment 12A | [Exp12A README](./Lab/Exp12A/README.md) | Node.js and Express routing, JSON responses, and EJS server-side templates |
-| Experiment 12B | [Exp12B README](./Lab/Exp12B/README.md) | Express cookies and session management |
-| Experiment 13A | [Exp13A README](./Lab/Exp13A/README.md) | Express and Mongoose user-management application |
+| Experiment 12A | [Exp12A README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Lab/Exp12A/README.md) | Node.js and Express routing, JSON responses, and EJS server-side templates |
+| Experiment 12B | [Exp12B README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Lab/Exp12B/README.md) | Express cookies and session management |
+| Experiment 13A | [Exp13A README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Lab/Exp13A/README.md) | Express and Mongoose user-management application |
 
 ## Django Projects
 
 | Experiment | README | Project Summary |
 |---|---|---|
-| Experiment 15 | [Exp15 README](./Lab/Exp15/README.md) | Basic Django To-Do application with SQLite |
-| Experiment 15 (v2) | [Exp15 v2 README](./Lab/Exp15(v2)/README.md) | Improved Django To-Do app with POST-only actions, validation, static assets, and safe object lookup |
-| UV Django Experiment | [ExpUV overview](./Lab/ExpUV/README.md) | Django project setup managed with UV |
-| College Django Project | [ExpUV College README](./Lab/ExpUV/college/README.md) | Django `college` project and `students` application |
+| Experiment 15 | [Exp15 README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Lab/Exp15/README.md) | Basic Django To-Do application with SQLite |
+| Experiment 15 (v2) | [Exp15 v2 README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Lab/Exp15%28v2%29/README.md) | Improved Django To-Do app with POST-only actions, validation, static assets, and safe object lookup |
+| UV Django Experiment | [ExpUV overview](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Lab/ExpUV/README.md) | Django project setup managed with UV |
+| College Django Project | [ExpUV College README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Lab/ExpUV/college/README.md) | Django `college` project and `students` application |
 
 ## PBL / Examination Work
 
 | Project | README | Project Summary |
 |---|---|---|
-| Eisenhower To-Do PBL | [PBL README](./Lab/Exam/eisenhower-todo/README.md) | Dockerized Express and MongoDB task application with automated testing and GitHub Actions CI/CD |
+| Eisenhower To-Do PBL | [PBL README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Lab/Exam/eisenhower-todo/README.md) | Dockerized Express and MongoDB task application with automated testing and GitHub Actions CI/CD |
 
 **PBL Repository:** [Shaily-Sinha/Eisenhower-Todo-PBL](https://github.com/Shaily-Sinha/Eisenhower-Todo-PBL)  
 **Docker Hub:** [eisenhower-todo-pbl](https://hub.docker.com/r/shaily01/eisenhower-todo-pbl)
@@ -96,31 +96,31 @@ submitted assignments.
 
 ## Unit 1
 
-The [Unit 1 README](./Theory/Unit1/README.md) links the lecture work in this unit.
+The [Unit 1 README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Theory/Unit1/README.md) links the lecture work in this unit.
 
 | Lecture | README | Project Summary |
 |---|---|---|
-| Lecture 3 | [Lecture 3 README](./Theory/Unit1/Lecture3/README.md) | Express.js with EJS and Flask routes/templates |
-| Lecture 5 | [Lecture 5 README](./Theory/Unit1/Lecture5/README.md) | FastAPI setup and student-management CRUD API |
-| Lecture 6 | [Lecture 6 README](./Theory/Unit1/Lecture6/README.md) | Express cookies and session management examples |
+| Lecture 3 | [Lecture 3 README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Theory/Unit1/Lecture3/README.md) | Express.js with EJS and Flask routes/templates |
+| Lecture 5 | [Lecture 5 README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Theory/Unit1/Lecture5/README.md) | FastAPI setup and student-management CRUD API |
+| Lecture 6 | [Lecture 6 README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Theory/Unit1/Lecture6/README.md) | Express cookies and session management examples |
 
 ## Unit 2
 
-The [Unit 2 README](./Theory/Unit2/README.md) links the lecture work in this unit.
+The [Unit 2 README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Theory/Unit2/README.md) links the lecture work in this unit.
 
 | Lecture | README | Project Summary |
 |---|---|---|
-| Lecture 15 | [Lecture 15 README](./Theory/Unit2/Lecture15/README.md) | E-commerce data modelling, SQLAlchemy/SQLite, Mongoose/MongoDB, and Pydantic validation |
-| Lecture 15 - Task 1 | [E-commerce model README](./Theory/Unit2/Lecture15/Task1/README.md) | Conceptual entity relationships and cardinality |
-| Lecture 19 | [Lecture 19 README](./Theory/Unit2/Lecture19/README.md) | FastAPI, SQLAlchemy, Pydantic, SQLite, filtering, pagination, CRUD, and enrollments |
+| Lecture 15 | [Lecture 15 README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Theory/Unit2/Lecture15/README.md) | E-commerce data modelling, SQLAlchemy/SQLite, Mongoose/MongoDB, and Pydantic validation |
+| Lecture 15 - Task 1 | [E-commerce model README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Theory/Unit2/Lecture15/Task1/README.md) | Conceptual entity relationships and cardinality |
+| Lecture 19 | [Lecture 19 README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Theory/Unit2/Lecture19/README.md) | FastAPI, SQLAlchemy, Pydantic, SQLite, filtering, pagination, CRUD, and enrollments |
 
 ## Unit 3
 
-The [Unit 3 README](./Theory/Unit3/README.md) links the lecture work in this unit.
+The [Unit 3 README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Theory/Unit3/README.md) links the lecture work in this unit.
 
 | Lecture | README | Project Summary |
 |---|---|---|
-| Lecture 26 | [Lecture 26 README](./Theory/Unit3/Lecture26/README.md) | Django project structure, URL routing, views, JSON responses, SQLite, and admin setup |
+| Lecture 26 | [Lecture 26 README](https://github.com/Shaily-Sinha/Backend-Development/blob/main/Theory/Unit3/Lecture26/README.md) | Django project structure, URL routing, views, JSON responses, SQLite, and admin setup |
 
 ---
 
