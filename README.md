@@ -33,18 +33,18 @@ Backend/
 
 | Experiment | Contents |
 | --- | --- |
-| [Experiment 1](./Lab/Exp1/) | HTML fundamentals and basic web-page structure. |
-| [Experiment 2](./Lab/Exp2/) | CSS using external, internal, and inline styles; selectors, layout, and animations. |
+| [Experiment 1](./Lab/Exp1/README.md) | HTML fundamentals and basic web-page structure. |
+| [Experiment 2](./Lab/Exp2/README.md) | CSS using external, internal, and inline styles; selectors, layout, and animations. |
 | [Experiment 3](./Lab/Exp3/README.md) | Responsive HTML/CSS web page. |
 | [Experiment 4](./Lab/Exp4/README.md) | Responsive pages built with Bootstrap and Tailwind CSS. |
 | [Experiment 5](./Lab/Exp5/README.md) | JavaScript arrays, objects, functions, string and data manipulation methods, and a simple Library Management utility. |
-| [Experiments 7 & 8](./Lab/Exp7%268/) | JavaScript and DOM-based web exercise. |
+| [Experiments 7 & 8](./Lab/Exp7%268/README.md) | JavaScript and DOM-based web exercise. |
 | [Experiments 9, 10 & 11](./Lab/Exp9%2C10%2C11/README.md) | Asynchronous data exchange using AJAX, JSON, XML, Fetch API, DOMParser, jQuery, and dynamic DOM updates. |
 | [Experiment 12A](./Lab/Exp12A/README.md) | Node.js, Express.js, JSON responses, routing, and EJS templating. |
 | [Experiment 12B](./Lab/Exp12B/README.md) | Cookies and session management with Express.js. |
 | [Experiment 13A](./Lab/Exp13A/README.md) | Express and Mongoose user-management application. |
-| [Experiment 15](./Lab/Exp15/) | Django todo application. |
-| [Experiment 15 (v2)](./Lab/Exp15%28v2%29/) | Enhanced Django todo application with static assets and shared templates. |
+| [Experiment 15](./Lab/Exp15/README.md) | Django todo application. |
+| [Experiment 15 (v2)](./Lab/Exp15%28v2%29/README.md) | Enhanced Django todo application with static assets and shared templates. |
 | [UV/Django experiment](./Lab/ExpUV/college/README.md) | Django college project managed with `uv`. |
 | [Exam / PBL](./Lab/Exam/eisenhower-todo/README.md) | Eisenhower Todo application with Docker, MongoDB, automated testing, and GitHub Actions CI/CD. |
 
@@ -58,12 +58,12 @@ Backend/
 
 ### Unit 2
 
-- [Lecture 15](./Theory/Unit2/Lecture15/) — e-commerce data modelling, SQLite, MongoDB/Mongoose, and validation exercises.
-- [Lecture 19](./Theory/Unit2/Lecture19/) — FastAPI and SQLAlchemy student API.
+- [Lecture 15](./Theory/Unit2/Lecture15/README.md) — e-commerce data modelling, SQLite, MongoDB/Mongoose, and validation exercises.
+- [Lecture 19](./Theory/Unit2/Lecture19/README.md) — FastAPI and SQLAlchemy student API.
 
 ### Unit 3
 
-- [Lecture 26](./Theory/Unit3/Lecture26/student_system/) — Django student-system project.
+- [Lecture 26](./Theory/Unit3/Lecture26/student_system/README.md) — Django student-system project.
 
 ## Technologies Represented
 
