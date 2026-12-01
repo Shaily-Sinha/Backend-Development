@@ -26,44 +26,44 @@ Backend/
 
 ## Assignments
 
-- [Assignment 1 — Notes App](./Assignments/Assignment1/README.md): browser-based notes application with LocalStorage, search, filters, themes, drag-and-drop, and JSON import/export.
-- [Assignment 2 — PostgreSQL and JSONB](./Assignments/Assignment2/README.md): relational product catalogue with flexible JSONB attributes, JSONB operators, GIN indexing, and a MongoDB comparison.
+- [Assignment 1 — Notes App](./Assignments/Assignment1/): Browser-based notes application with LocalStorage, search, filters, themes, drag-and-drop, and JSON import/export.
+- [Assignment 2 — PostgreSQL and JSONB](./Assignments/Assignment2/): Relational product catalogue with flexible JSONB attributes, JSONB operators, GIN indexing, and a MongoDB comparison.
 
 ## Laboratory Work
 
 | Experiment | Contents |
 | --- | --- |
-| [Experiment 1](./Lab/Exp1/README.md) | HTML fundamentals and basic web-page structure. |
-| [Experiment 2](./Lab/Exp2/README.md) | CSS using external, internal, and inline styles; selectors, layout, and animations. |
-| [Experiment 3](./Lab/Exp3/README.md) | Responsive HTML/CSS web page. |
-| [Experiment 4](./Lab/Exp4/README.md) | Responsive pages built with Bootstrap and Tailwind CSS. |
-| [Experiment 5](./Lab/Exp5/README.md) | JavaScript arrays, objects, functions, string and data manipulation methods, and a simple Library Management utility. |
-| [Experiments 7 & 8](./Lab/Exp7%268/README.md) | JavaScript and DOM-based web exercise. |
-| [Experiments 9, 10 & 11](./Lab/Exp9_10_11/README.md) | Asynchronous data exchange using AJAX, JSON, XML, Fetch API, DOMParser, jQuery, and dynamic DOM updates. |
-| [Experiment 12A](./Lab/Exp12A/README.md) | Node.js, Express.js, JSON responses, routing, and EJS templating. |
-| [Experiment 12B](./Lab/Exp12B/README.md) | Cookies and session management with Express.js. |
-| [Experiment 13A](./Lab/Exp13A/README.md) | Express and Mongoose user-management application. |
-| [Experiment 15](./Lab/Exp15/README.md) | Django todo application. |
-| [Experiment 15 (v2)](./Lab/Exp15%28v2%29/README.md) | Enhanced Django todo application with static assets and shared templates. |
-| [UV/Django experiment](./Lab/ExpUV/college/README.md) | Django college project managed with `uv`. |
-| [Exam / PBL](./Lab/Exam/eisenhower-todo/README.md) | Eisenhower Todo application with Docker, MongoDB, automated testing, and GitHub Actions CI/CD. |
+| [Experiment 1](./Lab/Exp1/) | HTML5 fundamentals, semantic elements, text formatting, lists, tables, forms, multimedia, and interactive elements. |
+| [Experiment 2](./Lab/Exp2/) | External, internal, and inline CSS; selectors, Flexbox, Grid, responsive design, transitions, and animations. |
+| [Experiment 3](./Lab/Exp3/) | Responsive HTML/CSS web page. |
+| [Experiment 4](./Lab/Exp4/) | Responsive pages built with Bootstrap and Tailwind CSS. |
+| [Experiment 5](./Lab/Exp5/) | JavaScript arrays, objects, functions, string and data manipulation methods, and a simple Library Management utility. |
+| [Experiments 7 & 8](./Lab/Exp7%268/) | JavaScript and DOM-based web exercise. |
+| [Experiments 9, 10 & 11](./Lab/Exp9_10_11/) | Asynchronous data exchange using AJAX, JSON, XML, Fetch API, DOMParser, jQuery, and dynamic DOM updates. |
+| [Experiment 12A](./Lab/Exp12A/) | Node.js, Express.js, JSON responses, routing, and EJS templating. |
+| [Experiment 12B](./Lab/Exp12B/) | Cookies and session management with Express.js. |
+| [Experiment 13A](./Lab/Exp13A/) | Express and Mongoose user-management application. |
+| [Experiment 15](./Lab/Exp15/) | Django todo application. |
+| [Experiment 15 (v2)](./Lab/Exp15%28v2%29/) | Enhanced Django todo application with static assets and shared templates. |
+| [UV/Django Experiment](./Lab/ExpUV/college/) | Django college project managed with `uv`. |
+| [Exam / PBL](./Lab/Exam/eisenhower-todo/) | Eisenhower Todo application with Docker, MongoDB, automated testing, and GitHub Actions CI/CD. |
 
 ## Theory Implementations
 
 ### Unit 1
 
-- [Lecture 3](./Theory/Unit1/Lecture3/README.md) — Express with EJS and a Flask application.
-- [Lecture 5](./Theory/Unit1/Lecture5/README.md) — FastAPI student-management CRUD API.
-- [Lecture 6](./Theory/Unit1/Lecture6/README.md) — Express sessions and cookies.
+- [Lecture 3](./Theory/Unit1/Lecture3/) — Express with EJS and a Flask application.
+- [Lecture 5](./Theory/Unit1/Lecture5/) — FastAPI student-management CRUD API.
+- [Lecture 6](./Theory/Unit1/Lecture6/) — Express sessions and cookies.
 
 ### Unit 2
 
-- [Lecture 15](./Theory/Unit2/Lecture15/README.md) — e-commerce data modelling, SQLite, MongoDB/Mongoose, and validation exercises.
-- [Lecture 19](./Theory/Unit2/Lecture19/README.md) — FastAPI and SQLAlchemy student API.
+- [Lecture 15](./Theory/Unit2/Lecture15/) — E-commerce data modelling, SQLite, MongoDB/Mongoose, and validation exercises.
+- [Lecture 19](./Theory/Unit2/Lecture19/) — FastAPI and SQLAlchemy student API.
 
 ### Unit 3
 
-- [Lecture 26](./Theory/Unit3/Lecture26/README.md) — Django student-system project.
+- [Lecture 26](./Theory/Unit3/Lecture26/) — Django student-system project.
 
 ## Technologies Represented
 
@@ -89,7 +89,7 @@ Backend/
 
 ## Running an Individual Project
 
-Each project is self-contained. Open the README in its directory first; it lists its dependencies and run instructions.
+Each project is self-contained. Open the documentation in its directory first; it lists its dependencies and run instructions.
 
 Common patterns are:
 
@@ -101,7 +101,7 @@ npm start
 # Django projects
 python manage.py runserver
 
-# FastAPI projects (where applicable)
+# FastAPI projects
 uvicorn main:app --reload
 ```
 
@@ -124,8 +124,8 @@ This starts the Express application and MongoDB together. The included `automati
 
 ## PBL Quick Links
 
-- [PBL source repository](https://github.com/Shaily-Sinha/Eisenhower-Todo-PBL)
-- [Docker Hub image](https://hub.docker.com/r/shaily01/eisenhower-todo-pbl)
+- [PBL Source Repository](https://github.com/Shaily-Sinha/Eisenhower-Todo-PBL)
+- [Docker Hub Image](https://hub.docker.com/r/shaily01/eisenhower-todo-pbl)
 
 ## Author
 
