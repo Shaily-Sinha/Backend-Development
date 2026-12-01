@@ -1,20 +1,17 @@
-# Experiment 2 - CSS Styling and Layout
+# Experiment 2 – CSS Styling and Layout
 
-Experiment 2 is a collection of static examples that demonstrates how CSS
-changes the appearance and layout of HTML content. It compares CSS placement
-methods and shows common selectors, responsive layout systems, transitions,
-and animations.
+This experiment demonstrates different methods of applying CSS to HTML pages and explores CSS selectors, responsive layouts, Flexbox, Grid, transitions, and animations.
 
-## Examples
+## Parts
 
 | Part | File | Concepts |
-|---|---|---|
-| A | `parta/index-external.html` | External stylesheets, reusable CSS, cards, responsive grids |
-| B | `partb/index-internal.html` | Internal `<style>` rules and single-page styling |
-| C | `partc/index-inline.html` | Element-level `style` attributes and specificity |
-| D | `partd/index-selectors.html` | Universal, type, class, ID, attribute, and pseudo selectors |
-| E | `parte/index-layout.html` | Flexbox and CSS Grid |
-| F | `partf/index-animations.html` | CSS transitions, keyframes, and hover effects |
+| --- | --- | --- |
+| Part A | `parta/index-external.html` | External CSS, reusable stylesheets, cards, responsive design |
+| Part B | `partb/index-internal.html` | Internal CSS using the `<style>` element |
+| Part C | `partc/index-inline.html` | Inline CSS using the `style` attribute |
+| Part D | `partd/index-selectors.html` | Element, class, ID, descendant, child, sibling, attribute, pseudo-class and pseudo-element selectors |
+| Part E | `parte/index-layout.html` | CSS Flexbox, CSS Grid and responsive layouts |
+| Part F | `partf/index-animations.html` | CSS transitions, keyframe animations and hover effects |
 
 ## Project Structure
 
@@ -31,48 +28,65 @@ Exp2/
 │   └── index-selectors.html
 ├── parte/
 │   └── index-layout.html
-└── partf/
-    └── index-animations.html
+├── partf/
+│   └── index-animations.html
+└── README.md
 ```
 
-## Requirements
+## Concepts Demonstrated
 
-- A modern web browser
-- Optional: Python 3 for local hosting
-
-The examples do not require a package manager or backend service.
+- External, internal and inline CSS
+- CSS cascade and specificity
+- Element, class and ID selectors
+- Descendant and child selectors
+- Sibling selectors
+- Attribute selectors
+- Pseudo-classes and pseudo-elements
+- CSS box model
+- Flexbox
+- CSS Grid
+- Responsive design
+- Media queries
+- CSS transitions
+- Keyframe animations
+- Hover effects
 
 ## How to Run
 
-### Option 1 - Open files directly
+No package installation or backend server is required.
 
-Open any `index-*.html` file in a browser. External CSS is resolved through
-`parta/styles.css`.
-
-### Option 2 - Start a local server
-
-```powershell
-cd "D:\UPES_FILES\SEM 5\Backend\Lab\Exp2"
-python -m http.server 8000
-```
-
-Open:
+Open any of the HTML files directly in a modern web browser:
 
 ```text
-http://localhost:8000/parta/index-external.html
-http://localhost:8000/partb/index-internal.html
-http://localhost:8000/partc/index-inline.html
-http://localhost:8000/partd/index-selectors.html
-http://localhost:8000/parte/index-layout.html
-http://localhost:8000/partf/index-animations.html
+parta/index-external.html
+partb/index-internal.html
+partc/index-inline.html
+partd/index-selectors.html
+parte/index-layout.html
+partf/index-animations.html
 ```
 
-Stop the server with `Ctrl+C`.
+Alternatively, the files can be opened using the **Live Server** extension in Visual Studio Code.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- Visual Studio Code
+- Browser Developer Tools
 
 ## Learning Outcomes
 
-- Compare external, internal, and inline CSS.
-- Understand CSS specificity and selector targeting.
-- Build layouts with Flexbox and CSS Grid.
-- Create interactive hover, transition, and animation effects.
-- Use browser developer tools to inspect computed styles.
+After completing this experiment:
+
+- Understand the difference between external, internal and inline CSS.
+- Apply different types of CSS selectors.
+- Understand CSS specificity and inheritance.
+- Use the CSS box model for layout management.
+- Create modern layouts using Flexbox and CSS Grid.
+- Implement responsive designs using media queries.
+- Create transitions, animations and interactive hover effects.
+
+## Conclusion
+
+This experiment demonstrates different approaches to CSS styling and shows how selectors, layouts, responsive design, transitions, and animations can be used to create structured and visually interactive web pages.

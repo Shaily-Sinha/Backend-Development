@@ -39,7 +39,7 @@ Backend/
 | [Experiment 4](./Lab/Exp4/README.md) | Responsive pages built with Bootstrap and Tailwind CSS. |
 | [Experiment 5](./Lab/Exp5/README.md) | JavaScript arrays, objects, functions, string and data manipulation methods, and a simple Library Management utility. |
 | [Experiments 7 & 8](./Lab/Exp7%268/README.md) | JavaScript and DOM-based web exercise. |
-| [Experiments 9, 10 & 11](./Lab/Exp9%2C10%2C11/README.md) | Asynchronous data exchange using AJAX, JSON, XML, Fetch API, DOMParser, jQuery, and dynamic DOM updates. |
+| [Experiments 9, 10 & 11](./Lab/Exp9_10_11/README.md) | Asynchronous data exchange using AJAX, JSON, XML, Fetch API, DOMParser, jQuery, and dynamic DOM updates. |
 | [Experiment 12A](./Lab/Exp12A/README.md) | Node.js, Express.js, JSON responses, routing, and EJS templating. |
 | [Experiment 12B](./Lab/Exp12B/README.md) | Cookies and session management with Express.js. |
 | [Experiment 13A](./Lab/Exp13A/README.md) | Express and Mongoose user-management application. |
@@ -63,7 +63,7 @@ Backend/
 
 ### Unit 3
 
-- [Lecture 26](./Theory/Unit3/Lecture26/student_system/README.md) — Django student-system project.
+- [Lecture 26](./Theory/Unit3/Lecture26/README.md) — Django student-system project.
 
 ## Technologies Represented
 
